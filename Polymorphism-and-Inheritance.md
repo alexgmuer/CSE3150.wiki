@@ -1,3 +1,9 @@
+# Inheritance
+Inheritance is when a class can inherit the data members of another class. 
+This can be done via public, protected, or private inheritance, however public 
+inheritance allows for runtime polymorphism and is thus preferred as the compiler 
+can optimize code generation.
+
 # Polymorphism
 When the same entity behaves differently in different scenarios. For example, C++ 
 allows for operators to be overloaded to act differently for different classes  
